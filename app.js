@@ -5,7 +5,7 @@ const express = require('express');
 const app = express();
 const path = require('path');
 const fetch = require('node-fetch');
-const PORT = process.env.PORT || 8000;
+const PORT = process.env.PORT || 3702;
 const api_path = 'https://na1.api.riotgames.com/lol';
 
 // This logic is used for Heroku deployment
